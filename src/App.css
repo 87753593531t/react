@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  background-color: #fafafa;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  width: 500px;
+  margin: auto;
+}
+
+.logo {
+  text-align: center;
+  font-family: cursive;
+  padding: 20px;
+}
+
+.post {
+  background: white;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+  padding: 15px;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+}
+
+.author {
+  font-weight: bold;
+}
+
+.post-image {
+  width: 100%;
+  height: 300px;   /* биіктігі */
+  object-fit: cover;
+  margin-top: 10px;
+}
+
+.like-icon {
+  font-size: 22px;
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+.post-text {
+  margin-bottom: 5px;
+}
+
+.tags {
+  color: #3f729b;
+}
+
+.icons {
+  display: flex;          /* ЕҢ МАҢЫЗДЫ */
+  flex-direction: row;    /* Қасында тұру үшін */
+  align-items: center;
+  gap: 15px;
+  margin: 10px 10px;
+  
+}
+
+.icon {
+  font-size: 22px;
+  cursor: pointer;
+}
